@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Abdulrahman",
+      "age": 23,
+      "email": "bdulrahman.t.gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Mohamed",
+      "age": 40,
+      "email": "Mohamedali.gmail.com"
+    },
+    {
+      "id": 3,
+      "name": "Mostafa",
+      "age": 33,
+      "email": "Mostafaabdo.gmail.com"
+    },
+    {
+      "id": 4,
+      "name": "Yousef",
+      "age": 13,
+      "email": "yousefessam.gmail.com"
+    },
+    {
+      "id": 5,
+      "name": "Sara",
+      "age": 21,
+      "email": "Saramhmd.gmail.com"
+    },
+    {
+      "id": 6,
+      "name": "Ali",
+      "age": 25,
+      "email": "Alima3lol.gmail.com"
+    }
+  ]
+}
